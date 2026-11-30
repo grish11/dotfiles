@@ -45,6 +45,17 @@
   nix.settings.experimental-features = ["nix-command" "flakes"];
   nixpkgs.config.allowUnfree = true;
 
+  # One shared copy of nixpkgs-unstable, available as pkgs.unstable.
+  # Home Manager gets it too because of useGlobalPkgs.
+  nixpkgs.overlays = [
+    (final: prev: {
+      unstable = import inputs.nixpkgs-unstable {
+        inherit (final.stdenv.hostPlatform) system;
+        config.allowUnfree = true;
+      };
+    })
+  ];
+
   # Delete old system versions once a week. Anything newer than 14 days
   # stays, so you can still roll back from the boot menu.
   nix.gc = {
@@ -130,6 +141,12 @@
   environment.localBinInPath = true; # ~/.local/bin on PATH (uv tools)
 
   # --- User ------------------------------------------------------------------
+
+  # Rootless: the daemon runs as you, so Docker access no longer means root access.
+  virtualisation.docker.rootless = {
+    enable = true;
+    setSocketVariable = true; # sets DOCKER_HOST so the `docker` CLI finds it
+  };
 
   # zsh must be enabled system-wide to be a login shell.
   # Its actual config lives in home/default.nix.

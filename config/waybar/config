@@ -35,9 +35,7 @@
   },
 
   "pulseaudio": {
-      "format": "<b>vol</b>:{volume}% /",
-      "on-click": "pactl set-sink-mute @DEFAULT_SINK@ toggle",
-      "on-click-right": "pavucontrol"
+      "format": "<b>vol</b>:{volume}% /"
   },
 
   "battery": {

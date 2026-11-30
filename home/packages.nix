@@ -1,14 +1,5 @@
 # User packages, grouped by purpose.
-{
-  pkgs,
-  inputs,
-  ...
-}: let
-  unstable = import inputs.nixpkgs-unstable {
-    system = pkgs.stdenv.hostPlatform.system;
-    config.allowUnfree = true;
-  };
-in {
+{pkgs, ...}: {
   home.packages = with pkgs; [
     # --- CLI tools ---
     tree
@@ -17,13 +8,14 @@ in {
     fastfetch
     unzip
     exiftool
-    claude-code
+    unstable.claude-code
     yazi
     unstable.ani-cli
 
     # --- Development ---
     nodejs
     uv
+    ripgrep
     gleam
     beamPackages.erlang # for gleam
     beamPackages.rebar3 # also for gleam
@@ -39,9 +31,11 @@ in {
     gdb
     sqlite-interactive
     elan
+    poppler-utils # Help claude search PDF's better
 
     # --- Hyprland desktop ---
     kitty
+    symbola
     waybar
     rofi
     hyprlock
