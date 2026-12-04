@@ -59,7 +59,7 @@
     vesktop
     spotify
     bitwarden-desktop
-    nautilus
+    dux-files
     vscode
     unstable.code-cursor
     xournalpp

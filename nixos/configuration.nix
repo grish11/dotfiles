@@ -30,7 +30,6 @@
 
     # Quiet boot (press Esc during boot to see messages).
     consoleLogLevel = 3;
-    initrd.verbose = false;
     kernelParams = [
       "quiet"
       "splash"
@@ -81,7 +80,7 @@
 
   services.mullvad-vpn = {
     enable = true;
-    package = pkgs.mullvad-vpn; # GUI build (the default is CLI-only)
+    gui.enable = true;
   };
 
   # --- Desktop ---------------------------------------------------------------

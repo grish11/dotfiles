@@ -28,7 +28,7 @@ hl.monitor({ output = "", mode = "2560x1440@180", position = "auto", scale = 1 }
 ---------------------
 
 local terminal = "kitty"
-local fileManager = "nautilus"
+local fileManager = "dfiles"
 local menu = "rofi -show drun"
 
 -------------------
