@@ -11,6 +11,8 @@
     unstable.claude-code
     yazi
     unstable.ani-cli
+    wl-clipboard
+    file
 
     # --- Development ---
     nodejs
@@ -55,16 +57,15 @@
 
     # --- Apps ---
     librewolf
-    tor-browser
     vesktop
     spotify
     bitwarden-desktop
     dux-files
     vscode
-    unstable.code-cursor
     xournalpp
     localsend
     wootility
+    tor-browser
 
     # --- Games ---
     osu-lazer-bin

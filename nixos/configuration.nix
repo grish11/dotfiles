@@ -30,14 +30,12 @@
 
     # Quiet boot (press Esc during boot to see messages).
     consoleLogLevel = 3;
-    kernelParams = [
-      "quiet"
-      "splash"
-      "boot.shell_on_fail"
-      "udev.log_priority=3"
-      "rd.systemd.show_status=auto"
-    ];
+    kernelParams = ["quiet"];
   };
+
+  # Live tree of systemd jobs on the console during boot and shutdown,
+  # instead of scrolling log lines. Also draws the LUKS/passphrase prompt.
+  services.bootvine.enable = true;
 
   # --- Nix -------------------------------------------------------------------
 
