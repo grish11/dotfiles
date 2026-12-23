@@ -9,6 +9,8 @@
     unzip
     exiftool
     unstable.claude-code
+    unstable.codex
+    rustup # Is this needed?
     yazi
     unstable.ani-cli
     wl-clipboard
@@ -29,8 +31,6 @@
         ipyparallel
         numpy
       ]))
-    gcc
-    gdb
     sqlite-interactive
     elan
     poppler-utils # Help claude search PDF's better
@@ -73,9 +73,9 @@
       jdks = [jdk25 jdk21 jdk17 jdk8];
     })
     lunar-client
+    taisei
 
     # --- Fonts ---
     nerd-fonts.jetbrains-mono
-    nerd-fonts.fira-code
   ];
 }

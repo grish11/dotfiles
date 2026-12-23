@@ -19,7 +19,7 @@ hl.monitor({ output = "eDP-1", mode = "2880x1920@120", position = "0x0", scale =
 -- home monitor
 --hl.monitor({ output = "DP-2", mode = "2560x1440@180", position = "1728x0", scale = 1 })
 
-hl.monitor({ output = "", mode = "2560x1440@180", position = "auto", scale = 1 })
+hl.monitor({ output = "", mode = "3440x3400@160", position = "auto", scale = 1 })
 --hl.monitor({ output = "desc:Sony SONY PJ 0x01010101", mode = "1920x1080@24", position = "auto", scale = 1 })
 --hl.monitor({ output = "desc:Sony SONY PJ 0x01010101", mode = "1920x1080@60", position = "auto", scale = 1 })
 
